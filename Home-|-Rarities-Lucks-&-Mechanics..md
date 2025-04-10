@@ -1,4 +1,4 @@
-# Welcome to the Cat Roam Game a Twitch Game Bot!
+# A Welcome to the Cat Roam Game a Twitch Game Bot!
 
 You can view on the right side of github for Commands or Shop Commands.
 
